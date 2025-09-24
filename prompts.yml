@@ -1,0 +1,40 @@
+models:
+  model1: 
+    name:
+      "sarvamai/sarvam-m:free"
+    description:
+      "A free LLM model by Sarvam AI."
+  model2: 
+    name:
+      "meta-llama/llama-4-maverick:free"
+    description:
+      "A free LLM model by Meta."
+  model3: 
+    name:
+      "qwen/qwen2.5-vl-32b-instruct:free"
+    description:
+      "A free LLM model by Qwen."
+  model4: 
+    name:
+      "google/gemma-3-27b-it:free"
+    description:
+      "A free LLM model by Google."
+
+system-prompts:
+  prompt1: "You are a friendly assistant."
+  prompt2: "I am looking for some inspiration."
+  prompt3: "You are an automobile and ecology expert."
+  prompt4: "You are a population and economy expert.  Give me a structured response."
+
+user-prompts:
+  user-prompt1: "What are the emerging job trends in Data Science?"
+  user-prompt2: "Two quotes from a great person."
+  user-prompt3: "What are the carbon footprints of three types of vehicles: diesel car, petrol car and electric car?"
+  user-prompt4: "What are the three most populous cities in the world? Include the current population and the country as well."
+  
+
+#rest:
+#  url: "https://example.org/primenumbers/v1"
+#  port: 8443
+
+#prime_numbers: [2, 3, 5, 7, 11, 13, 17, 19]
